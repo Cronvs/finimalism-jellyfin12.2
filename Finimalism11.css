@@ -218,6 +218,8 @@ h1 {
 
 .layout-desktop p.overview:hover,
 .layout-tv p.overview:focus {
+  position: relative;
+  z-index: 10;
   width: calc(100vw - 38em);
   background: rgb(var(--tint));
   border: 0.5px solid;
@@ -3363,11 +3365,12 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   overflow-y: scroll;
 }
 
-.layout-desktop .verticalSection.detailVerticalSection.moreFromArtistSection,
-.layout-tv .verticalSection.detailVerticalSection.moreFromArtistSection {
+.layout-desktop #itemDetailPage .verticalSection.detailVerticalSection.moreFromArtistSection,
+.layout-tv #itemDetailPage .verticalSection.detailVerticalSection.moreFromArtistSection {
   bottom: 1em !important;
   left: 28em;
   z-index: 9;
+  height: 12.5em;
   max-width: calc(100vw - 38em) !important;
 }
 
