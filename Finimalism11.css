@@ -84,7 +84,6 @@ html {
   left: 0;
   width: 100%;
   height: calc(100% + 4em);
-  background: ;
   background-size: cover;
   opacity: 1;
   z-index: -1;
@@ -103,7 +102,6 @@ html {
   left: 0;
   width: 100%;
   height: 100%;
-  background: ;
   background-size: cover;
   opacity: 1;
   z-index: -1;
@@ -331,7 +329,7 @@ h1 {
 .quality-overlay-container {
   opacity: 0;
   transition: opacity 0.3s;
-  transition-delay: opacity 0.5s;
+  transition-delay: 0.5s;
 }
 
 .card:hover .quality-overlay-container {
@@ -823,14 +821,14 @@ h1 {
 }
 
 .emby-button.show-focus:focus {
-  filter: drop-shadow(0 0 1px rgba(2, 2, 8px, 0.75));
+  filter: drop-shadow(0 0 1px rgba(2, 2, 2, 0.75));
   transform: scale(1);
 }
 .paper-icon-button-light.show-focus:focus {
   color: rgb(var(--accent)) !important;
 }
 
-button-flat:hover {
+.button-flat:hover {
   color: rgb(var(--accent)) !important;
 }
 
@@ -970,9 +968,6 @@ progress::-webkit-progress-value {
 }
 .osdTitle {
   margin-left: 0.5em;
-}
-
-.osdTimeText {
 }
 
 .videoOsdBottom {
@@ -1351,7 +1346,6 @@ progress {
 .layout-desktop .card.backdropCard:hover,
 .layout-desktop .card.squareCard:hover {
   -webkit-filter: none !important;
-  box-shadow: 0 0 5px 0, 255, 222;
   filter: none !important;
   transform: scale(1.02);
   transition: transform 1s ease;
@@ -1359,7 +1353,6 @@ progress {
 
 .layout-tv .card:focus {
   -webkit-filter: none !important;
-  box-shadow: 0 0 5px 0, 255, 222;
   filter: none !important;
   transition: transform 1s ease;
 }
@@ -1539,9 +1532,6 @@ progress {
 }
 
 @media (min-width:45em) {
-  .layout-desktop .headerTop,
-  .layout-tv .headerTop {
-  }
   .headerTabs {
     -webkit-align-items:center;
     align-items:center;
@@ -1667,9 +1657,6 @@ button.is-emby-button emby-button {
   align-items: center;
 }
 
-#myPreferencesMenuPage .sectionTitle {
-}
-
 #myPreferencesMenuPage .verticalSection-extrabottompadding .emby-button {
   width: fit-content;
   margin-left: 0 !important;
@@ -1750,16 +1737,16 @@ button.is-emby-button emby-button {
   margin: 0;
   padding-top: 0.5em;
 }
-  #albumsTab .itemsContainer.padded-left.padded-right.padded-right-withalphapicker.vertical-wrap {
-    display: flex;
-  }
-  .alphaPicker-fixed {
-    top: 9em;
-  }
-  [dir="ltr"] .alphaPicker-fixed-right {
-    right: max(env(safe-area-inset-right),0.5em);
-  }
+#albumsTab .itemsContainer.padded-left.padded-right.padded-right-withalphapicker.vertical-wrap {
+  display: flex;
 }
+.alphaPicker-fixed {
+  top: 9em;
+}
+[dir="ltr"] .alphaPicker-fixed-right {
+  right: max(env(safe-area-inset-right),0.5em);
+}
+
 
 #myPreferencesMenuPage .listItemIcon {
   margin: 0;
@@ -1779,10 +1766,6 @@ button.is-emby-button emby-button {
 .layout-desktop .homePage .section1.verticalSection .itemsContainer .card.overflowBackdropCard,
 .layout-tv .homePage .section1.verticalSection .itemsContainer .card.overflowBackdropCard {
   margin-top: 0em;
-}
-
-.layout-desktop .overflowBackdropCard,
-.layout-tv .overflowBackdropCard {
 }
 
 .verticalSection .card img {
@@ -1869,11 +1852,6 @@ button.is-emby-button emby-button {
   margin-left: 3.354em;
 }
 
-.layout-desktop .trackSelections .selectContainer {
-
-}
-
-
 @media (max-width: 50em) {
   .trackSelections .selectContainer {
     overflow: hidden;
@@ -1903,10 +1881,6 @@ button.is-emby-button emby-button {
   white-space: wrap;
 }
 
-.layout-desktop .verticalSection.section2 .card.overflowBackdropCard,
-.layout-tv .verticalSection.section2 .card.overflowBackdropCard {
-}
-
 .verticalSection.section0 .card[data-type="CollectionFolder"] .cardBox {
   background: transparent;
 }
@@ -1915,10 +1889,6 @@ button.is-emby-button emby-button {
 .verticalSection.section0 .textActionButton[data-type="UserView"]
  {
   display: none;
-}
-
-.layout-desktop .verticalSection-extrabottompadding,
-.layout-tv .verticalSection-extrabottompadding {
 }
 
 .content-primary, .padded-bottom-page, .page, .pageWithAbsoluteTabs .pageTabContent {
@@ -1977,7 +1947,7 @@ button.is-emby-button emby-button {
 }
 
 .upNextContainer .raised {
-  background: rgba(var(--accent), 0.41)
+  background: rgba(var(--accent), 0.41);
   border: transparent;
   padding: 0.8em;
   padding-left: 2em;
@@ -1991,45 +1961,12 @@ button.is-emby-button emby-button {
   max-width: 100%;
 }
 
-.upNextContainer .flex.flex-direction-row.upNextDialog-mediainfo {
-}
-
-
 .upNextContainer .raised:hover {
   background: #fff !important;
 }
 
-.raised.raised-mini.btnHide.upNextDialog-button.emby-button:hover {
-}
-
-/*Iskelderon's cleaner Scenes & Specials grid */
-@media (min-width:1800px) and (min-height:900px) {
-  #specialsCollapsible .emby-scroller,
-  #musicVideosCollapsible.emby-scroller,
-  #scenesCollapsible.emby-scroller {
-  }
-
-  #specialsCollapsible .emby-scrollbuttons,
-  #musicVideosCollapsible .emby-scrollbuttons,
-  #scenesCollapsible .emby-scrollbuttons  {
-  }
-
-  #specialsCollapsible .itemsContainer,
-  #musicVideosCollapsible .itemsContainer,
-  #scenesCollapsible .itemsContainer {
-  }
-
-  #specialsCollapsible .overflowBackdropCard,
-  #musicVideosCollapsible .overflowBackdropCard,
-  #scenesCollapsible .overflowBackdropCard {
-  }
-}
-
-.osdControls {
-}
-
 .css-4yt2of, .css-139vfv2 {
-  background-color: rgb(var(--tint))
+  background-color: rgb(var(--tint));
   color: rgb(255, 255, 255);
   background-image: none;
 }
@@ -2070,9 +2007,6 @@ button.is-emby-button emby-button {
   text-decoration: underline;
 }
 
-#myPreferencesPage .readOnlycontent {
-}
-
 #myPreferencesMenuPage .verticalSection-extrabottompadding .emby-button .listItem {
   justify-content: center;
   overflow: visible;
@@ -2096,7 +2030,7 @@ button.is-emby-button emby-button {
 }
 
 #myPreferencesMenuPage .verticalSection-extrabottompadding .emby-button .listItemBodyText {
-  text-overflow: visible !important;
+  text-overflow: clip !important;
 }
 
 .layout-desktop div.itemMiscInfo.itemMiscInfo-primary,
@@ -2267,14 +2201,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   .layout-tv .emby-tab-button {
     color: #fff;
   }
-  #moviesTab .listItem {
-  }
-
-  #moviesTab .listItemBody.itemAction {
-  }
-
-  #moviesTab .secondary.listItemMediaInfo {
-  }
 
   #moviesTab .secondary.listItemMediaInfo .mediaInfoItem {
     transform: translateX(-50%);
@@ -2291,15 +2217,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
   #moviesTab .listViewUserDataButtons {
     justify-content: space-around;
-  }
-
-  #seriesTab .listItem {
-  }
-
-  #seriesTab .listItemBody.itemAction {
-  }
-
-  #seriesTab .secondary.listItemMediaInfo {
   }
 
   #seriesTab .secondary.listItemMediaInfo .mediaInfoItem {
@@ -2319,15 +2236,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
     justify-content: space-around;
   }
   
-  #episodesTab .listItem {
-  }
-
-  #episodesTab .listItemBody.itemAction {
-  }
-
-  #episodesTab .secondary.listItemMediaInfo {
-  }
-
   #episodesTab .secondary.listItemMediaInfo .mediaInfoItem {
     transform: translateX(-50%);
     justify-content: center !important;
@@ -2346,9 +2254,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
   #episodesTab .listViewUserDataButtons {
     justify-content: space-around;
-  }
-
-  #genresTab .portraitCard, .squareCard {
   }
 }
 
@@ -2395,9 +2300,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   border-radius: 0em !important;
 }
 
-#displayPreferencesPage .sectionTitle {
-}
-
 .card.overflowPortraitCard.card-hoverable.card-withuserdata:hover .countIndicator.indicator {
   opacity: 0;
 }
@@ -2408,9 +2310,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .countIndicator.indicator {
   transition: opacity 0.3s ease;
-}
-
-[dir="ltr"] .emby-scrollbuttons {
 }
 
 #castCollapsible .emby-scrollbuttons.padded-right,
@@ -2457,16 +2356,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   color: #fff;
 }
 
-.layout-desktop .headerTabs.sectionTabs .tabs-viewmenubar.emby-tabs.focusable.scrollX {
-}
-
-.collectionItems {
-}
-
-
 @media (max-width: 1000px) {
-  .raised.homeLibraryButton {
-  }
   .raised.homeLibraryButton {
     justify-content: center;
     border-radius: 0em !important;
@@ -2479,10 +2369,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
     grid-template-columns: repeat(2, 1fr); /* 2 column layout */
     grid-gap: 1em;
   }
-}
-
-.layout-desktop #homeTab .emby-scrollbuttons.padded-right,
-.layout-tv #homeTab .emby-scrollbuttons.padded-right {
 }
 
 #homeTab button[data-direction="left"] {
@@ -2551,13 +2437,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 #itemDetailPage button[data-direction="right"]:hover {
   color: #fff !important;
   opacity: 1;
-}
-
-.layout-tv .cardBox.cardBox-bottompadded {
-}
-
-.layout-desktop .listItemImage-large,
-.layout-tv .listItemImage-large {
 }
 
 .layout-desktop #itemDetailPage .listItem-content,
@@ -2636,10 +2515,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop .listItem-bottomoverview.secondary,
 .layout-tv .listItem-bottomoverview.secondary {
   text-align: justify;
-}
-
-.nowPlayingInfoContainer .nowPlayingInfoControls .infoContainer.flex {
-
 }
 
 .infoContainer, .sliderContainer {
@@ -3084,9 +2959,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   width: 20em;
 }
 
-.layout-desktop .detailsGroupItem.genres.content.focuscontainer-x {
-}
-
 .layout-desktop .itemDetailsGroup .detailsGroupItem,
 .layout-tv .itemDetailsGroup .detailsGroupItem {
   font-weight: 400;
@@ -3111,7 +2983,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   -webkit-line-clamp: 2;
   overflow: hidden;
   text-overflow: ellipsis;
-  transition: transform 0s color 0.3s;
+  transition: transform 0s, color 0.3s;
   font-weight: 600;
 }
 
@@ -3123,15 +2995,8 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   transform: scale(1);
 }
 
-.layout-desktop #itemDetailPage .nextUpItems .card.overflowBackdropCard.card-hoverable.card-withuserdata,
-.layout-tv #itemDetailPage .nextUpItems .card.overflowBackdropCard.card-hoverable.card-withuserdata {
-}
-
 .alphaPickerButton:hover {
   color: rgba(255, 255, 255, 0.75);
-}
-
-.mainDrawer {
 }
 
 .layout-desktop .subtitleSync,
@@ -3202,12 +3067,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   max-height: 100vh;
 }
 
-.layout-desktop #songsTab .itemsContainer.vertical-list {
-}
-
-.layout-desktop #songsTab .itemsContainer.vertical-list .listItemBody.itemAction {
-}
-
 #nowPlayingPage .remoteControlContent.padded-left.padded-right.padded-bottom.hideVideoButtons::before {
   content: "";
   position: fixed;
@@ -3240,22 +3099,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .localUsers .cardText-secondary {
   height: auto;
   white-space: pre-wrap;
-}
-@media (min-width: 70em) {
-  .localUsers .squareCard {
-  }
-}
-
-@media (max-width: 70em) {
-  .localUsers .squareCard {
-  }
-}
-
-@media (min-aspect-ratio: 21/9) and (max-aspect-ratio: 30/9) and (min-width: 3000px) and (max-width: 3440px) {
-  body {
-  }
-}
-.sectionTitle.sectionTitle-cards {
 }
 
 #itemDetailPage button[data-direction="left"] {
@@ -3305,6 +3148,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop #itemDetailPage:has(#guestCastCollapsible:not(.hide)) #castCollapsible.verticalSection.detailVerticalSection,
 .layout-tv #itemDetailPage:has(#guestCastCollapsible:not(.hide)) #castCollapsible.verticalSection.detailVerticalSection {
   flex: 0 0 60vh;
+  left: 28em;
   max-width: calc(60vw + -54vh);
   margin-bottom: 0.2em;
   transition: width 0.2s ease-out 1s, background-color 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s;
@@ -3331,6 +3175,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-tv #itemDetailPage:has(#guestCastCollapsible.hide) #castCollapsible.verticalSection.detailVerticalSection {
   flex: 1 1 auto;
   width: 100%;
+  left: 28em;
   max-width: calc(93vw - 60vh);
   border-radius: var(--rounding);
   transition: max-width 0.2s ease-out 2s, background 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s !important;
@@ -3559,11 +3404,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   margin-top: 0px;
 }
 
-.layout-desktop #childrenContent .itemsContainer:hover,
-.layout-tv #childrenContent .itemsContainer:hover {
-  background: ;
-}
-
 .layout-desktop #listChildrenCollapsible .sectionTitle.sectionTitle-cards,
 .layout-tv #listChildrenCollapsible .sectionTitle.sectionTitle-cards {
   padding-top: 0em;
@@ -3627,24 +3467,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop .detailsGroupItem .content,
 .layout-tv .detailsGroupItem .content {
   text-align: left;
-}
-
-.layout-desktop #homeTab .verticalSection.section2.emby-scroller-container,
-.layout-tv #homeTab .verticalSection.section2 {
-}
-
-@media (min-width: 1000px) {
-  .layout-desktop .card.overflowBackdropCard, 
-  .layout-tv .card.overflowBackdropCard {
-  }
-  .layout-desktop .overflowPortraitCard, 
-  .layout-tv .overflowPortraitCard,
-  .layout-desktop .overflowSquareCard, 
-  .layout-tv .overflowSquareCard {
-  }
-  .layout-desktop .verticalSection.detailVerticalSection.moreFromSeasonSection .card.overflowBackdropCard, 
-  .layout-tv .verticalSection.detailVerticalSection.moreFromSeasonSection .card.overflowBackdropCard {
-  }
 }
 
 .layout-desktop #childrenContent .itemsContainer.padded-right.vertical-wrap,
@@ -3834,26 +3656,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   display: none;
 }
 
-@media (max-height: 1200px) {
-  .spotlightiframe {
-  }
-  .layout-desktop .card.overflowBackdropCard, 
-  .layout-tv .card.overflowBackdropCard {
-  }
-  .layout-desktop .overflowPortraitCard, 
-  .layout-tv .overflowPortraitCard,
-  .layout-desktop .overflowSquareCard, 
-  .layout-tv .overflowSquareCard {
-  }
-  .layout-desktop .verticalSection.detailVerticalSection.moreFromSeasonSection .card.overflowBackdropCard, 
-  .layout-tv .verticalSection.detailVerticalSection.moreFromSeasonSection .card.overflowBackdropCard {
-  }
-}
-
 @media (max-width: 1400px) and (min-height: 870px) {
-  .layout-desktop .headerTabs,
-  .layout-tv .headerTabs {
-  }
   .layout-desktop .emby-tab-button,
   .layout-desktop .emby-tab-button {
     background: transparent;
@@ -3876,10 +3679,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
     vertical-align: middle;
     width: auto;
   }
-}
-
-.layout-desktop #childrenContent .childrenItemsContainer.itemsContainer.padded-right.vertical-list .listItemBody.itemAction.listItemBody-noleftpadding,
-.layout-tv #childrenContent .childrenItemsContainer.itemsContainer.padded-right.vertical-list .listItemBody.itemAction.listItemBody-noleftpadding {
 }
 
 .layout-desktop .pageTitleWithLogo,
@@ -3957,20 +3756,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   padding-left: 26.2em;
 }
 
-
-.layout-desktop .page.libraryPage.noSecondaryNavPage.mainAnimatedPage .vertical-wrap.itemsContainer.centered,
-.layout-tv .page.libraryPage.noSecondaryNavPage.mainAnimatedPage .vertical-wrap.itemsContainer.centered {
-}
-
-@media (min-height: 25.9375em) {
-  [dir="ltr"] .padded-right-withalphapicker {
-  }
-}
-
-@media (min-width: 900px) {
-    .dashboardDocument .mainAnimatedPage:not(.metadataEditorPage) {
-    }
-}
 
 .layout-desktop .detailRibbon,
 .layout-tv .detailRibbon {
@@ -4119,9 +3904,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   scroll-snap-align: start;
 }
 
-.layout-tv #itemDetailPage .listItem {
-}
-
 .pageTitleWithLogo {
   width: 6.25em;
   height: 1.4em;
@@ -4236,9 +4018,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop .card.overflowBackdropCard .cardOverlayButton-br .cardOverlayButton.cardOverlayButton-hover.itemAction.paper-icon-button-light.emby-button.playstatebutton-played,
 .layout-tv .card.overflowBackdropCard .cardOverlayButton-br .cardOverlayButton.cardOverlayButton-hover.itemAction.paper-icon-button-light.emby-button.playstatebutton-played {
   padding-top: 0.3vh;
-}
-
-.layout-tv .itemsContainer.scrollSlider.focuscontainer-x.animatedScrollX.itemsContainer-tv {
 }
 
 #indexPage button[data-direction="left"],
@@ -4412,7 +4191,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   padding-left: 0;
 }
 
-.layout-tv .trackselections {
+.layout-tv .trackSelections {
   animation: none;
   opacity: 1;
 }
@@ -4503,7 +4282,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 /* --- Episode Page --- */
 
-.layout-desktop .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #itemBackdrop
+.layout-desktop .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #itemBackdrop,
 .layout-tv .itemDetailPage:has(.button-link.itemAction.emby-button.show-focus[data-type="Season"]) #itemBackdrop,
 .layout-desktop .itemDetailPage:has(.itemName.infoText.subtitle) #itemBackdrop,
 .layout-tv .itemDetailPage:has(.itemName.infoText.subtitle) #itemBackdrop {
@@ -4545,10 +4324,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-tv .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) .itemDetailsGroup .detailsGroupItem.directorsGroup .directorsLabel.label,
 .layout-tv .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) .itemDetailsGroup .detailsGroupItem.studiosGroup .studiosLabel.label {
   text-align: center;
-}
-
-.layout-desktop .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) div.itemMiscInfo.itemMiscInfo-primary,
-.layout-tv .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) div.itemMiscInfo.itemMiscInfo-primary {
 }
 
 .layout-desktop .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) div.itemMiscInfo.itemMiscInfo-primary,
@@ -4747,10 +4522,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   overflow-y: scroll;
 }
 
-.layout-desktop .itemDetailPage:has(.collectionItems) .overview.detail-clamp-text {
-
-}
-
 .layout-desktop .cardImageContainer .language-overlay-container,
 .layout-tv .cardImageContainer .language-overlay-container {
   max-width: 2em;
@@ -4778,10 +4549,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop .card:hover .genre-overlay-container,
 .layout-tv .card:hover .genre-overlay-container {
   opacity: 1;
-}
-
-.layout-desktop .cardImageContainer .quality-overlay-container,
-.layout-tv .cardImageContainer .quality-overlay-container {
 }
 
 .layout-desktop .genre-tag,
@@ -4834,7 +4601,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
     line-height: 2.5vh;
 }
 
-.layout-desktop.trackSelections .selectLabel::before,
+.layout-desktop .trackSelections .selectLabel::before,
 .layout-tv .trackSelections .selectLabel::before {
     font-size: 1vw;
     line-height: 1vh;
@@ -5630,9 +5397,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 /* --------------- MOBILE --------------- */
 
-.layout-mobile .card {
-}
-
 @media (orientation: landscape) {
   .layout-mobile body {
     font-size: 3.5vh;
@@ -5643,9 +5407,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   .layout-mobile body {
     font-size: 3.5vw;
   }
-}
-
-.layout-mobile div.itemMiscInfo.itemMiscInfo-primary {
 }
 
 .layout-mobile .trackSelections {
@@ -5659,9 +5420,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   padding-right: 0.5em;
   margin-left: 4%;
   color: #eee !important;
-}
-
-.layout-mobile p.overview.detail-clamp-text {
 }
 
 .layout-mobile .itemDetailsGroup,
@@ -5679,9 +5437,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   margin-top: 2em;
 }
 
-.layout-mobile span.homeLibraryText {
-}
-
 .layout-mobile .itemName.infoText.parentNameLast {
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -5691,7 +5446,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   font-weight: 700;
 }
 
-@media (max-width:800x) {
+@media (max-width:800px) {
   .layout-mobile .itemName.infoText.parentNameLast {
     max-width: 59vw;
     width: 59vw;
@@ -5705,7 +5460,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-mobile .detailPagePrimaryContainer {
   background: transparent;
-  padding-left: 
 
 }
 .layout-mobile .adminDrawerLogo {
@@ -5818,10 +5572,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   }
 }
 
-.layout-mobile .videoOsdBottom {
-}
-
-
 @media (orientation: landscape) {
   .layout-mobile .detailPageContent {
     padding-left: 25%;
@@ -5877,12 +5627,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-mobile .cardOverlayButtonIcon {
   display: none !important;
-}
-
-.layout-mobile .sectionTitle.sectionTitle-cards {
-}
-
-.layout-mobile .flex.align-items-center.justify-content-center.flex-wrap-wrap.padded-top.padded-left.padded-right.padded-bottom.focuscontainer-x {
 }
 
 .layout-mobile .headerTabs {
@@ -6173,11 +5917,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   display: flex;
 }
 
-@media (orientation: landscape) {
-  .layout-mobile .detailButton {
-  }
-}
-
 .layout-mobile .detailPagePrimaryContent {
   padding-top: 0.25em;
   position: relative;
@@ -6209,8 +5948,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 }
 
 @media (orientation: landscape) and (max-width:1400px) {
-  .layout-mobile .detailRibbon {
-  }
   .layout-mobile [dir="ltr"] .infoWrapper {
       padding-left: 2%;
       width: 98%;
@@ -6226,17 +5963,9 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   padding-right: 0;
 }
 
-@media (orientation: landscape){
-  .layout-mobile .button-flat {
-  }
-}
-
 .layout-mobile .headerLeft {
   display: -webkit-flex;
   display: flex;
-}
-
-.layout-mobile .upNextContainer {
 }
 
 .layout-mobile .upNextContainer .flex.flex-direction-row.upNextDialog-mediainfo {
@@ -6981,3 +6710,4 @@ body,
 
 
 /* ==== end of Jellyfin 12.2 modern UI adapter ==== */
+
