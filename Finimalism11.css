@@ -290,7 +290,7 @@ h1 {
   display: block;
   overflow: scroll;
   height: 9em;
-  width: calc(90vw + -54vh);
+  width: calc(100vw - 32em);
   padding-top: 0.4em;
 }
 
@@ -299,7 +299,7 @@ h1 {
   margin-top: -17em;
   height: unset;
   position: relative;
-  max-width: calc(98vw - 60vh);
+  max-width: calc(100vw - 32em);
 }
 
 .layout-desktop .itemDetailPage:has(.detailImageContainer > .card .cardImageIcon.person) #listChildrenCollapsible #childrenContent .itemsContainer.padded-right.vertical-wrap,
@@ -316,7 +316,7 @@ h1 {
 
 .layout-desktop .itemDetailPage:has(.listItem.listItem-largeImage[data-type="Episode"]) .overview.detail-clamp-text,
 .layout-tv .itemDetailPage:has(.listItem.listItem-largeImage[data-type="Episode"]) .overview.detail-clamp-text {
-  width: calc(90vw - 60vh);
+  width: calc(100vw - 38em);
   transition: width 0.2s ease-out 1s, background-color 1s ease-out 0s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 0s, padding-right 0s ease-out 1s;
   max-height: 5em !important;
   overflow-y: scroll !important;
@@ -2058,7 +2058,7 @@ button.is-emby-button emby-button {
 
 .layout-desktop div.itemMiscInfo.itemMiscInfo-primary:hover,
 .layout-tv div.itemMiscInfo.itemMiscInfo-primary:focus {
-  width: calc(91vw - 65vh);
+  width: calc(100vw - 38em);
   transition: width 0.2s ease-out 1s, background-color 1s ease-out 0s, border-color 0.5s ease-out 0s, padding-left 1s ease-out 0.25s, padding-right 1s ease-out 0.25s;
   background-color: rgb(var(--tint));
   border: 0.5px solid;
@@ -3135,7 +3135,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   pointer-events: all;
   position: absolute;
   bottom: 0em;
-  max-width: calc(90vw - 60vh);
+  max-width: calc(100vw - 38em);
   transition: max-width 0.5s;
   transition-delay: 0.5s;
   height: 17.7em;
@@ -3368,7 +3368,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   bottom: 1em !important;
   left: 28em;
   z-index: 9;
-  max-width: calc(96vw - 28em) !important;
+  max-width: calc(100vw - 38em) !important;
 }
 
 .layout-desktop .textActionButton,
@@ -4094,8 +4094,8 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-tv .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible.verticalSection.detailVerticalSection,
 .layout-desktop .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible.verticalSection.detailVerticalSection .listItem,
 .layout-tv .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible.verticalSection.detailVerticalSection .listItem {
-  width: calc(93vw - 47vh) !important;
-  max-width: calc(93vw - 47vh) !important;
+  width: calc(100vw - 32em) !important;
+  max-width: calc(100vw - 32em) !important;
 }
 
 .layout-desktop .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) .listViewUserDataButtons,
@@ -4283,6 +4283,18 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 }
 
 /* --- Episode Page --- */
+
+.layout-desktop #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]):has(#guestCastCollapsible.hide) #castCollapsible.verticalSection.detailVerticalSection,
+.layout-tv #itemDetailPage:has(.button-link.itemAction.emby-button.show-focus[data-type="Season"]):has(#guestCastCollapsible.hide) #castCollapsible.verticalSection.detailVerticalSection {
+  left: 33.2em;
+  max-width: calc(100vw - 44em);
+}
+
+.layout-desktop #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]):has(#guestCastCollapsible:not(.hide)) #castCollapsible.verticalSection.detailVerticalSection,
+.layout-tv #itemDetailPage:has(.button-link.itemAction.emby-button.show-focus[data-type="Season"]):has(#guestCastCollapsible:not(.hide)) #castCollapsible.verticalSection.detailVerticalSection {
+  left: 33.2em;
+  max-width: calc(62vw - 33.2em);
+}
 
 .layout-desktop .itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #itemBackdrop,
 .layout-tv .itemDetailPage:has(.button-link.itemAction.emby-button.show-focus[data-type="Season"]) #itemBackdrop,
