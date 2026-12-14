@@ -201,7 +201,7 @@ h1 {
 
 .layout-desktop .itemDetailPage:has(.card.overflowPortraitCard.card-hoverable.card-withuserdata[data-type="Season"]) p.overview:hover,
 .layout-tv .itemDetailPage:has(.card.overflowPortraitCard.card-hoverable.card-withuserdata[data-type="Season"]) p.overview:focus {
-  width: calc(93vw - 60vh);
+  width: calc(100vw - 38em);
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -218,7 +218,7 @@ h1 {
 
 .layout-desktop p.overview:hover,
 .layout-tv p.overview:focus {
-  width: calc(93vw - 60vh);
+  width: calc(100vw - 38em);
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -345,7 +345,7 @@ h1 {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 1;
   overflow: hidden;
-  width: calc(93vw - 60vh);
+  width: calc(100vw - 38em);
 }
 
 .detailImageContainer:has(.cardImageIcon.material-icons.person) {
@@ -1485,10 +1485,10 @@ progress {
 
 .layout-desktop .detailImageContainer .card.backdropCard, 
 .layout-tv .detailImageContainer .card.backdropCard {
-  width: 22.975em;
-  top: 24.5em;
+  width: 19.145em;
+  top: 16em;
   left: 4.3em;
-  min-width: 265px;
+  min-width: unset;
   filter: drop-shadow(-6px 2px 8px rgba(0, 0, 0, 0.58));
   max-width: unset;
 }
@@ -3147,9 +3147,9 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-desktop #itemDetailPage:has(#guestCastCollapsible:not(.hide)) #castCollapsible.verticalSection.detailVerticalSection,
 .layout-tv #itemDetailPage:has(#guestCastCollapsible:not(.hide)) #castCollapsible.verticalSection.detailVerticalSection {
-  flex: 0 0 60vh;
+  flex: 0 0 auto;
   left: 28em;
-  max-width: calc(60vw + -54vh);
+  max-width: calc(62vw - 28em);
   margin-bottom: 0.2em;
   transition: width 0.2s ease-out 1s, background-color 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s;
   border-radius: var(--rounding) !important;
@@ -3176,7 +3176,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   flex: 1 1 auto;
   width: 100%;
   left: 28em;
-  max-width: calc(93vw - 60vh);
+  max-width: calc(100vw - 38em);
   border-radius: var(--rounding);
   transition: max-width 0.2s ease-out 2s, background 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s !important;
   height: 12.83em;
@@ -3206,8 +3206,9 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-desktop #itemDetailPage #guestCastCollapsible.verticalSection.detailVerticalSection,
 .layout-tv #itemDetailPage #guestCastCollapsible.verticalSection.detailVerticalSection {
-  margin-left: calc(63vw + -54vh);
-  max-width: 30vw;
+  left: 63vw;
+  margin-left: 0;
+  max-width: calc(37vw - 10em);
   border-radius: var(--rounding);
   transition: max-width 0.2s ease-out 2s, background 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s !important;
   height: 22vh;
@@ -3365,8 +3366,9 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop .verticalSection.detailVerticalSection.moreFromArtistSection,
 .layout-tv .verticalSection.detailVerticalSection.moreFromArtistSection {
   bottom: 1em !important;
+  left: 28em;
   z-index: 9;
-  max-width: calc(91vw - 60vh) !important;
+  max-width: calc(96vw - 28em) !important;
 }
 
 .layout-desktop .textActionButton,
@@ -3437,7 +3439,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-tv #specialsCollapsible:focus,
 .layout-desktop .verticalSection.detailVerticalSection.moreFromArtistSection:hover,
 .layout-tv .verticalSection.detailVerticalSection.moreFromArtistSection:focus {
-  max-width: calc(95.5vw - 61.5vh) !important;
+  max-width: calc(100vw - 38em) !important;
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -3576,7 +3578,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-desktop .mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:hover,
 .layout-tv .mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:focus {
-  max-width: calc(94.5vw - 60vh) !important;
+  max-width: calc(100vw - 44em) !important;
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -3612,7 +3614,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-desktop #scenesCollapsible:hover,
 .layout-tv #scenesCollapsible:focus {
-  max-width: calc(95.5vw - 61.5vh) !important;
+  max-width: calc(100vw - 38em) !important;
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -4712,7 +4714,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-desktop .verticalSection.detailVerticalSection.moreFromSeasonSection.emby-scroller-container:hover,
 .layout-tv .verticalSection.detailVerticalSection.moreFromSeasonSection:focus {
-  max-width: calc(94.5vw - 60vh) !important;
+  max-width: calc(100vw - 44em) !important;
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -6683,7 +6685,7 @@ body,
 
 .layout-desktop .skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:hover,
 .layout-tv .skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:focus {
-  max-width: calc(94.5vw - 60vh) !important;
+  max-width: calc(100vw - 44em) !important;
   background: rgb(var(--tint));
   border: 0.5px solid;
   border-color: #fff3;
@@ -6710,4 +6712,3 @@ body,
 
 
 /* ==== end of Jellyfin 12.2 modern UI adapter ==== */
-
