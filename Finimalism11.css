@@ -7,14 +7,42 @@
    ========================================================================== */
 @import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap');
 
-:root { 
-  --accent: 133, 100, 255; 
-  --backdropBlur: blur(0px); 
-  --detailGradient: linear-gradient( 54deg, rgba(var(--tint), 1) 0%, rgba(var(--tint), 0.99996337890625) 6.25%, rgba(var(--tint), 0.9994140625) 12.5%, rgba(var(--tint), 0.99703369140625) 18.75%, rgba(var(--tint), 0.990625) 25%, rgba(var(--tint), 0.97711181640625) 31.25%, rgba(var(--tint), 0.9525390625) 37.5%, rgba(var(--tint), 0.91207275390625) 43.75%, rgba(var(--tint), 0.85) 50%, rgba(var(--tint), 0.78792724609375) 56.25%, rgba(var(--tint), 0.7474609375) 62.5%, rgba(var(--tint), 0.72288818359375) 68.75%, rgba(var(--tint), 0.709375) 75%, rgba(var(--tint), 0.70296630859375) 81.25%, rgba(var(--tint), 0.7005859375) 87.5%, rgba(var(--tint), 0.70003662109375) 93.75%, rgba(var(--tint), 0.7) 100%); 
-  --loginGradient: linear-gradient( 180deg, rgba(var(--tint), 1) 0%, rgba(var(--tint), 0.99996337890625) 6.25%, rgba(var(--tint), 0.9994140625) 12.5%, rgba(var(--tint), 0.99703369140625) 18.75%, rgba(var(--tint), 0.990625) 25%, rgba(var(--tint), 0.97711181640625) 31.25%, rgba(var(--tint), 0.9525390625) 37.5%, rgba(var(--tint), 0.91207275390625) 43.75%, rgba(var(--tint), 0.85) 50%, rgba(var(--tint), 0.78792724609375) 56.25%, rgba(var(--tint), 0.7474609375) 62.5%, rgba(var(--tint), 0.72288818359375) 68.75%, rgba(var(--tint), 0.709375) 75%, rgba(var(--tint), 0.70296630859375) 81.25%, rgba(var(--tint), 0.7005859375) 87.5%, rgba(var(--tint), 0.70003662109375) 93.75%, rgba(var(--tint), 0.7) 100%); 
-  --tint: 17, 14, 30; 
-  --tint2: 71, 51, 145; 
+:root {
+  --accent: 133, 100, 255;
+  --detailGradient: linear-gradient(54deg, rgba(var(--tint), 1) 0%, rgba(var(--tint), 0.99) 25%, rgba(var(--tint), 0.85) 50%, rgba(var(--tint), 0.71) 75%, rgba(var(--tint), 0.7) 100%);
+  --loginGradient: linear-gradient(180deg, rgba(var(--tint), 1) 0%, rgba(var(--tint), 0.99) 25%, rgba(var(--tint), 0.85) 50%, rgba(var(--tint), 0.71) 75%, rgba(var(--tint), 0.7) 100%);
+  --tint: 17, 14, 30;
+  --tint2: 71, 51, 145;
   --rounding: 0.8em;
+  --selection: 170, 95, 200;
+  --accentSpace: 133 100 255;
+  --tintSpace: 17 14 30;
+  --tint2Space: 71 51 145;
+  --jf-palette-primary-main: rgb(var(--accent));
+  --jf-palette-primary-light: rgb(var(--accent));
+  --jf-palette-primary-dark: color-mix(in srgb, rgb(var(--accent)) 82%, #000);
+  --jf-palette-primary-contrastText: #fff;
+  --jf-palette-primary-mainChannel: var(--accentSpace);
+  --jf-palette-secondary-main: rgb(var(--accent));
+  --jf-palette-secondary-contrastText: #fff;
+  --jf-palette-secondary-mainChannel: var(--accentSpace);
+  --jf-palette-background-default: rgb(var(--tint));
+  --jf-palette-background-defaultChannel: var(--tintSpace);
+  --jf-palette-background-paper: rgb(var(--tint));
+  --jf-palette-background-paperChannel: var(--tintSpace);
+  --jf-palette-AppBar-defaultBg: rgb(var(--tint));
+  --jf-palette-AppBar-transparentBg: rgba(var(--tint), 0.4);
+  --jf-palette-text-primary: #fff;
+  --jf-palette-text-secondary: rgba(255, 255, 255, 0.7);
+  --jf-palette-common-white: #fff;
+  --jf-palette-divider: rgba(255, 255, 255, 0.12);
+  --jf-palette-Button-inheritContainedBg: rgba(var(--tint2), 0.5);
+  --jf-palette-Button-inheritContainedHoverBg: rgba(var(--tint2), 0.8);
+  --jf-palette-SnackbarContent-bg: rgb(var(--tint));
+  --jf-palette-SnackbarContent-color: #fff;
+  --jf-palette-FilledInput-bg: rgba(255, 255, 255, 0.09);
+  --jf-palette-FilledInput-borderColor: rgba(255, 255, 255, 0.12);
+  --jf-palette-action-selectedOpacity: 0.2;
 }
 
 body {
@@ -43,21 +71,6 @@ html {
   border-color: rgb(var(--accent));
 }
 
-.sections.homeSectionsContainer::before {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  background: rgb(var(--tint));
-  background-size: cover;
-  opacity: 0;
-  z-index: -1;
-  background-attachment: fixed;
-  pointer-events: none;
-}
-
 .pageTabContent.is-active::before {
   content: '';
   position: fixed;
@@ -68,7 +81,6 @@ html {
   background: rgba(var(--tint), 0.86);
   background-size: cover;
   z-index: -1;
-  background-attachment: fixed;
 }
 
 .detailPagePrimaryContainer {
@@ -77,34 +89,9 @@ html {
   pointer-events: none;
 }
 
-.detailPagePrimaryContainer::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: calc(100% + 4em);
-  background-size: cover;
-  opacity: 1;
-  z-index: -1;
-  margin-top: -4em;
-}
-
 .detailPageSecondaryContainer {
   position: relative;
   z-index: 1;
-}
-
-.detailPageSecondaryContainer::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-size: cover;
-  opacity: 1;
-  z-index: -1;
 }
 
 .headerTop {
@@ -434,15 +421,6 @@ h1 {
   text-align: center;
 }
 
-.layout-desktop #childrenContent .listItemBodyText.secondary.listItem-overview.listItemBodyText,
-.layout-tv #childrenContent .listItemBodyText.secondary.listItem-overview.listItemBodyText {
-  transition: filter 0.8s, opacity 0.8s;
-  filter: blur(0px);
-  opacity: 1;
-}
-
-:root {--selection: 170, 95, 200;}
-
 .backgroundContainer.withBackdrop {
   background-color: rgba(0, 0, 0, 0);
 }
@@ -460,7 +438,7 @@ h1 {
 
 .raised, .fab, a[data-role="button"] {
   background: rgb(var(--tint));
-  transition: all 0.2s !important;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s !important;
   border: 1px solid white;
   font-weight: 900;
 }
@@ -475,19 +453,7 @@ h1 {
   background-color: rgba(0, 0, 0, 0) !important;
 }
 
-.defaultCardBackground1 {
-  background-color: rgb(var(--tint2));
-}
-.defaultCardBackground2 {
-  background-color: rgb(var(--tint2));
-}
-.defaultCardBackground3 {
-  background-color: rgb(var(--tint2));
-}
-.defaultCardBackground4 {
-  background-color: rgb(var(--tint2));
-}
-.defaultCardBackground5 {
+.defaultCardBackground1, .defaultCardBackground2, .defaultCardBackground3, .defaultCardBackground4, .defaultCardBackground5 {
   background-color: rgb(var(--tint2));
 }
 
@@ -702,7 +668,7 @@ h1 {
 .pageTitle {
   margin-top: auto; 
   margin-bottom: auto;
-  filter: drop-shadow(0px 0px 1.5px rgb(0, 0, 0));
+  text-shadow: 0 0 2px rgb(0, 0, 0);
   color: #fff;
 }
 
@@ -1035,6 +1001,7 @@ progress {
 .layout-desktop .sections.homeSectionsContainer .verticalSection,
 .layout-tv .sections.homeSectionsContainer .verticalSection {
   padding-left: max(env(safe-area-inset-left), calc(50% - 48vw - 1.25rem - 0.2em));
+  contain: layout style;
 }
 
 [dir="ltr"] .padded-left {
@@ -1204,26 +1171,18 @@ progress {
   border-right: solid 1px #fff !important;
 }
 
-@supports (backdrop-filter: blur(15px)) {
-  .dialog,
-  .mainDrawer,
-  .toast,
-  .appfooter {
-    backdrop-filter: blur(15px);
-    background-color: rgb(var(--tint));
-  }
-  .paper-icon-button-light:hover,
-  #itemDetailPage .itemProgressBar,
-  #dashboardPage .backgroundProgress > div {
-    backdrop-filter: blur(0px);
-  }
-  @media all and (max-width: 70em){
-    .cardOverlayButtonIcon {
-      background-color: rgba(0, 0, 0, 0) !important;
-    }
-  }
+.dialog,
+.mainDrawer,
+.toast,
+.appfooter {
+  background-color: rgb(var(--tint));
 }
 
+@media all and (max-width: 70em) {
+  .cardOverlayButtonIcon {
+    background-color: rgba(0, 0, 0, 0) !important;
+  }
+}
 
 .cardOverlayButton-br {
   position: absolute;
@@ -1355,9 +1314,8 @@ progress {
 }
 
 .layout-tv .card:focus {
-  -webkit-filter: none !important;
   filter: none !important;
-  transition: transform 1s ease;
+  transition: transform 0.1s ease;
 }
 
 .layout-desktop .homeLibraryButton,
@@ -1374,10 +1332,6 @@ progress {
   color: #000 !important;
   transform: revert;
   font-weight: 700;
-}
-
-.backdropImage {
-  filter: blur(0px) saturate(100%) contrast(110%) brightness(100%);
 }
 
 .listItem {
@@ -1911,8 +1865,6 @@ button.is-emby-button emby-button {
 
 .layout-desktop #childrenContent .listItemBodyText.secondary.listItem-overview.listItemBodyText,
 .layout-tv #childrenContent .listItemBodyText.secondary.listItem-overview.listItemBodyText {
-  transition: filter 0.8s, opacity 0.8s;
-  filter: blur(0px);
   opacity: 1;
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -1931,12 +1883,6 @@ button.is-emby-button emby-button {
   color: #ffffffe3;
   font-weight: 500;
   justify-content: space-between;
-}
-
-.layout-desktop #childrenContent .listItemBodyText.secondary.listItem-overview.listItemBodyText:hover,
-.layout-tv #childrenContent .listItemBodyText.secondary.listItem-overview.listItemBodyText:focus {
-  filter: blur(0px);
-  opacity: 1;
 }
 
 .cardOverlayButtonIcon, .cardOverlayButtonIcon.material-icons {
@@ -2040,7 +1986,7 @@ button.is-emby-button emby-button {
 .layout-tv div.itemMiscInfo.itemMiscInfo-primary {
   font-weight: 500;
   text-align: center;
-  filter: drop-shadow(0px 4px 1px #0005);
+  text-shadow: 0 4px 1px #0005;
   gap: 3%;
   margin-bottom: 0 !important;
   font-size: 0.9em;
@@ -2076,7 +2022,7 @@ button.is-emby-button emby-button {
 .layout-tv .itemName.originalTitle {
   font-weight: 600;
   text-align: center;
-  filter: drop-shadow(0px 4px 1px #0005);
+  text-shadow: 0 4px 1px #0005;
   justify-content: flex-start;
   width: 61vw;
   gap: 5%;
@@ -2088,7 +2034,7 @@ button.is-emby-button emby-button {
   top: 30.3em;
   left: 3.5em;
   width: 13.4em;
-  filter: drop-shadow(-1px 1px 2px black);
+  text-shadow: -1px 1px 2px black;
   line-height: unset;
   transform: translateY(-50%);
   font-weight: 600;
@@ -2100,7 +2046,7 @@ button.is-emby-button emby-button {
   top: 10.3em;
   left: 19.2em;
   width: 28.3em !important;
-  filter: drop-shadow(-1px 1px 2px black);
+  text-shadow: -1px 1px 2px black;
   line-height: unset;
   transform: translateY(-50%) translateX(-50%);
   font-weight: 600;
@@ -2344,7 +2290,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 }
 
 .listItemImage:hover {
-  box-shadow: 0px 0px 350px rgba(var(--accent), 0.1);
+  box-shadow: 0px 0px 24px rgba(var(--accent), 0.25);
 }
 
 .skinHeader {
@@ -2409,8 +2355,10 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   height: 2em;
   border-radius: 0.1em;
   cursor: pointer;
-  opacity: 0.1;
+  opacity: 0.5;
   margin: 0;
+  margin-right: 2.324em;
+  margin-top: 0em;
   width: 2em;
   padding: 0;
   padding-top: 0.5em;
@@ -2425,8 +2373,10 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   height: 2em;
   border-radius: 0.1em;
   cursor: pointer;
-  opacity: 0.1;
+  opacity: 0.5;
   margin: 0;
+  margin-right: 1em;
+  margin-top: 0em;
   width: 2em;
   padding: 0;
   padding-top: 0.5em;
@@ -2469,14 +2419,12 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop #itemDetailPage .listItem,
 .layout-tv #itemDetailPage .listItem {
   position: relative;
-  height: -webkit-fit-content;
-  height: -moz-fit-content;
+  height: fit-content;
   overflow: hidden;
   border-radius: var(--rounding);
-  backdrop-filter: blur(2px) brightness(81%);
   margin-bottom: 0.5%;
-  box-shadow: 0px 0px 2px rgb(0, 0, 0);
-  background: rgba(var(--tint), 0.6);
+  box-shadow: 0 0 2px #000;
+  background: rgba(var(--tint), 0.78);
 }
 
 .layout-desktop #itemDetailPage .listItem {
@@ -2485,7 +2433,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .listItem:hover,
 .listItem:focus {
-  transition: 0.2s;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
   background: rgba(0, 0, 0, 0.34);
   transform: scale(1.01);
 }
@@ -2568,227 +2516,35 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   filter: brightness(110%);
 }
 
-.itemExternalLinks a[href*="imdb.com"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/WWKKmLcC/imdb.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-  
-}
-
-.itemExternalLinks a[href*="imdb.com"] {
+.itemExternalLinks a[href] {
   font-size: 0;
 }
 
-.itemExternalLinks a[href*="trakt.tv"]::before {
+.itemExternalLinks a[href]::before {
   content: "";
   display: inline-block;
   width: 4vh;
   height: 2vh;
-  background-image: url('https://i.ibb.co/G6p74rm/trakt.png');
   background-size: contain;
   background-repeat: no-repeat;
   vertical-align: middle;
 }
 
-.itemExternalLinks a[href*="trakt.tv"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="themoviedb.org"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/Mk9r3tqm/tmdb.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="themoviedb.org"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="themoviedb.org/collection"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/9kvKdzj9/tmdbcollection.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="thetvdb.com"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/0jKrJ38d/tvdb.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="thetvdb.com"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="tvmaze.com"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/YTqbgfJc/tvmaze.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="tvmaze.com"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="anidb.net"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/GNzTYhz/anidb.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="anidb.net"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="anilist.co"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/tM2cNLZm/anilist.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="anilist.co"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="kitsu.app"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/Ng8RmDFg/kitsu.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="kitsu.app"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="theaudiodb.com"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/TMqCZLtp/theaudiodb.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="theaudiodb.com"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="music.apple.com"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/wZq3Xw5K/applemusic.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="music.apple.com"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="musicbrainz.org"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/r2mW8XbQ/musicbrainz.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="musicbrainz.org"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="myanimelist.net"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/YFbTWhnQ/myanimelist.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="myanimelist.net"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="kinopoisk.ru"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/N6TZ0yjZ/kinopoisk.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="kinopoisk.ru"] {
-  font-size: 0;
-}
-
-.itemExternalLinks a[href*="shokoanime.com"]::before {
-  content: "";
-  display: inline-block;
-  width: 4vh;
-  height: 2vh;
-  background-image: url('https://i.ibb.co/mChjxCk6/shokoanime.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  vertical-align: middle;
-}
-
-.itemExternalLinks a[href*="shokoanime.com"] {
-  font-size: 0;
-}
+.itemExternalLinks a[href*="imdb.com"]::before { background-image: url('/web/custom/ibb/imdb.png'); }
+.itemExternalLinks a[href*="trakt.tv"]::before { background-image: url('/web/custom/ibb/trakt.png'); }
+.itemExternalLinks a[href*="themoviedb.org"]::before { background-image: url('/web/custom/ibb/tmdb.png'); }
+.itemExternalLinks a[href*="themoviedb.org/collection"]::before { background-image: url('/web/custom/ibb/tmdbcollection.png'); }
+.itemExternalLinks a[href*="thetvdb.com"]::before { background-image: url('/web/custom/ibb/tvdb.png'); }
+.itemExternalLinks a[href*="tvmaze.com"]::before { background-image: url('/web/custom/ibb/tvmaze.png'); }
+.itemExternalLinks a[href*="anidb.net"]::before { background-image: url('/web/custom/ibb/anidb.png'); }
+.itemExternalLinks a[href*="anilist.co"]::before { background-image: url('/web/custom/ibb/anilist.png'); }
+.itemExternalLinks a[href*="kitsu.app"]::before { background-image: url('/web/custom/ibb/kitsu.png'); }
+.itemExternalLinks a[href*="theaudiodb.com"]::before { background-image: url('/web/custom/ibb/theaudiodb.png'); }
+.itemExternalLinks a[href*="music.apple.com"]::before { background-image: url('/web/custom/ibb/applemusic.png'); }
+.itemExternalLinks a[href*="musicbrainz.org"]::before { background-image: url('/web/custom/ibb/musicbrainz.png'); }
+.itemExternalLinks a[href*="myanimelist.net"]::before { background-image: url('/web/custom/ibb/myanimelist.png'); }
+.itemExternalLinks a[href*="kinopoisk.ru"]::before { background-image: url('/web/custom/ibb/kinopoisk.png'); }
+.itemExternalLinks a[href*="shokoanime.com"]::before { background-image: url('/web/custom/ibb/shokoanime.png'); }
 
 .itemExternalLinks.focuscontainer-x {
   color: #0002;
@@ -2867,7 +2623,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: normal;
-  filter: drop-shadow(-2px 4px 1px #0005);
+  text-shadow: -2px 4px 1px #0005;
   line-height: 1.1em;
   font-weight: 600;
   font-size: 151%;
@@ -3006,8 +2762,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   margin-top: 4em;
 }
 
-.layout-desktop .musicParentName, .layout-tv .musicParentName,
-.layout-tv .musicParentName, .layout-tv .musicParentName {
+.layout-desktop .musicParentName, .layout-tv .musicParentName {
   position: absolute;
   left: 9.4em;
   top: 3em;
@@ -3081,14 +2836,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop .videoPlayerContainer,
 .layout-tv .videoPlayerContainer {
   animation: 1240ms ease-in fadeTitle !important;
-  animation-name: fadeTitle !important;
-  animation-duration: 1240ms !important;
-  animation-timing-function: ease-in !important;
-  animation-delay: 0s !important;
-  animation-iteration-count: 1 !important;
-  animation-direction: normal !important;
-  animation-fill-mode: none !important;
-  animation-play-state: running !important;
   z-index: -1;
 }
 
@@ -3099,32 +2846,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .localUsers .cardText-secondary {
   height: auto;
   white-space: pre-wrap;
-}
-
-#itemDetailPage button[data-direction="left"] {
-  color: #fff;
-  cursor: pointer;
-  opacity: 0.5;
-  margin-right: 2.324em;
-  margin-top: 0em;
-}
-
-#itemDetailPage button[data-direction="right"] {
-  color: #fff;
-  cursor: pointer;
-  opacity: 0.5;
-  margin-right: 1em;
-  margin-top: 0em;
-}
-
-#itemDetailPage button[data-direction="left"]:hover {
-  color: #fff !important;
-  opacity: 1;
-}
-
-#itemDetailPage button[data-direction="right"]:hover {
-  color: #fff !important;
-  opacity: 1;
 }
 
 .layout-desktop #itemDetailPage .detailVerticalSection,
@@ -3562,12 +3283,17 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-tv #scenesCollapsible {
   top: 3.5em;
   left: 26.25em;
-  height: 16em;
+  height: 11.62em !important;
   position: fixed !important;
+  max-width: 54vh !important;
+  color: #fff;
+  transition: max-width 0.2s ease-out 1s, background-color 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s !important;
+  border-radius: var(--rounding) !important;
+  z-index: 1;
 }
 
-.layout-desktop .mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible,
-.layout-tv .mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible {
+.layout-desktop #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible,
+.layout-tv #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible {
   left: 33.2em;
   color: #fff;
   max-width: 54vh !important;
@@ -3577,8 +3303,8 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   height: 12.45em !important;
 }
 
-.layout-desktop .mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:hover,
-.layout-tv .mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:focus {
+.layout-desktop #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:hover,
+.layout-tv #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:focus {
   max-width: calc(100vw - 44em) !important;
   background: rgb(var(--tint));
   border: 0.5px solid;
@@ -3587,16 +3313,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   margin-left: -1px;
   transition: max-width 0.2s ease-out 1s, background-color 1s ease-out 0s, border-color 0.5s ease-out 0s, padding-left 1s ease-out 0.25s, padding-right 1s ease-out 0.25s, height 1s ease-out 0.25s !important;
   border-radius: var(--rounding);
-}
-
-.layout-desktop #scenesCollapsible,
-.layout-tv #scenesCollapsible {
-  max-width: 54vh !important;
-  color: #fff;
-  transition: max-width 0.2s ease-out 1s, background-color 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s !important;
-  border-radius: var(--rounding) !important;
-  height: 11.62em !important;
-  z-index: 1;
 }
 
 .layout-desktop #castCollapsible .card.overflowPortraitCard.personCard.card-hoverable.card-withuserdata,
@@ -3660,7 +3376,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 }
 
 @media (max-width: 1400px) and (min-height: 870px) {
-  .layout-desktop .emby-tab-button,
   .layout-desktop .emby-tab-button {
     background: transparent;
     border-radius: 0;
@@ -3766,21 +3481,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   margin-top: -4em;
   position: relative;
 }
-
-.layout-desktop .detailRibbon::before,
-.layout-tv .detailRibbon::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  background: transparent;
-    background-size: auto;
-  background-size: cover;
-  z-index: -1;
-  width: 100vw;
-}
-
 
 .layout-desktop #listChildrenCollapsible.verticalSection-extrabottompadding #childrenContent .itemsContainer.padded-right.vertical-list .listItem.listItem-largeImage.listItem-withContentWrapper .listItem-content .listItemBody.itemAction,
 .layout-tv #listChildrenCollapsible.verticalSection-extrabottompadding #childrenContent .itemsContainer.padded-right.itemsContainer-tv.vertical-list .listItem.itemAction.listItem-button .listItemBody {
@@ -3948,7 +3648,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   background-size: cover;
   opacity: 0.6;
   z-index: -1;
-  background-attachment: fixed;
   pointer-events: none;
   animation: fadeBackdrop 1s ease-out 2s forwards;
 }
@@ -3964,20 +3663,19 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   background-size: cover;
   opacity: 0.6;
   z-index: 0;
-  background-attachment: fixed;
   pointer-events: none;
   animation: fadeBackdrop 1s ease-out 2s forwards;
 }
 
-.mainAnimatedPages:has(.nextUpSection) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before,
-.mainAnimatedPages:has(.nextUpSection) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before {
+.page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage:has(.nextUpSection)::before {
   animation: fadeBackdrop 1s ease-out 2s forwards !important;
   opacity: 0.6;
 }
 
-.mainAnimatedPages:has(.listItem.listItem-largeImage.listItem-withContentWrapper[data-type="Episode"]) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before,
-.mainAnimatedPages:has(.listItem.itemAction.listItem-button.listItem-focusscale.listItem-largeImage[data-type="Episode"]) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before,
-.mainAnimatedPages:has(.button-link.itemAction.emby-button[data-type="Season"]) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before {
+.page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage:has(
+  .listItem.listItem-largeImage[data-type="Episode"],
+  .button-link.itemAction.emby-button[data-type="Season"]
+)::before {
   animation: none !important;
   opacity: 1;
 }
@@ -4121,8 +3819,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   justify-content: center;
 }
 
-.layout-desktop .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible .listItemImage.itemAction[data-action="playallfromhere"] .genre-overlay-container,
-.layout-tv .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible .listItemImage.itemAction[data-action="playallfromhere"] .genre-overlay-container,
 .layout-desktop .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible .listItemImage.itemAction[data-action="playallfromhere"] .genre-overlay-container,
 .layout-tv .itemDetailPage:has(.button-flat.btnPlaystate.detailButton.emby-button[data-type="Playlist"]) #listChildrenCollapsible .listItemImage.itemAction[data-action="playallfromhere"] .genre-overlay-container {
   opacity: 0;
@@ -4688,22 +4384,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   opacity: 0;
 }
 
-.detailPageWrapperContainer::before {
-  content: '';
-  position: absolute;
-  animation: fadeTitle 2s ease-out 2.5s forwards;
-  top: 0;
-  left: 0;
-  height: 100%;
-  background: transparent;
-  background-size: auto;
-  background-size: cover;
-  backdrop-filter: var(--backdropBlur);
-  z-index: -1;
-  width: 100vw;
-  height: 100vh;
-}
-
 .detailPageWrapperContainer:has(.listItem.listItem-largeImage.listItem-withContentWrapper[data-type="Episode"]),
 .detailPageWrapperContainer:has(.listItem.itemAction.listItem-button.listItem-focusscale.listItem-largeImage[data-type="Episode"]),
 .detailPageWrapperContainer:has(.button-link.itemAction.emby-button[data-type="Season"]) {
@@ -4862,13 +4542,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   }
 }
 
-/* 4k resolution */
-@media (min-width: 3000px) {
-  .spotlightiframe {
-    margin-top: -3.5em !important;
-  }
-}
-
 /* 4k TV resolution */
 @media (min-width: 3000px) {
   .layout-tv body {
@@ -4907,14 +4580,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 .layout-desktop #similarCollapsible.verticalSection.detailVerticalSection.verticalSection-extrabottompadding.emby-scroller-container,
 .layout-tv #similarCollapsible.verticalSection.detailVerticalSection.verticalSection-extrabottompadding {
   position: fixed;
-  top: 0em;
-  right: 0em;
-  width: 5vw;
-}
-
-.layout-desktop #similarCollapsible.verticalSection.detailVerticalSection.verticalSection-extrabottompadding.emby-scroller-container,
-.layout-tv #similarCollapsible.verticalSection.detailVerticalSection.verticalSection-extrabottompadding {
-  position: fixed;
   top: 3.32em;
   right: 0em;
   width: 18.33em;
@@ -4934,7 +4599,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   right: 0;
   width: 8.1em;
   height: 100vh;
-  background: linear-gradient(90deg, rgb(6.667% 5.49% 11.765% / 0) 0%, rgb(6.667% 5.49% 11.765% / 0.0728076171875) 6.25%, rgb(6.667% 5.49% 11.765% / 0.132421875) 12.5%, rgb(6.667% 5.49% 11.765% / 0.1805419921875) 18.75%, rgb(6.667% 5.49% 11.765% / 0.21875) 25%, rgb(6.667% 5.49% 11.765% / 0.2485107421875) 31.25%, rgb(6.667% 5.49% 11.765% / 0.271171875) 37.5%, rgb(6.667% 5.49% 11.765% / 0.2879638671875) 43.75%, rgb(6.667% 5.49% 11.765% / 0.3) 50%, rgb(6.667% 5.49% 11.765% / 0.3082763671875) 56.25%, rgb(6.667% 5.49% 11.765% / 0.313671875) 62.5%, rgb(6.667% 5.49% 11.765% / 0.3169482421875) 68.75%, rgb(6.667% 5.49% 11.765% / 0.31875000000000003) 75%, rgb(6.667% 5.49% 11.765% / 0.31960449218750003) 81.25%, rgb(6.667% 5.49% 11.765% / 0.319921875) 87.5%, rgb(6.667% 5.49% 11.765% / 0.3199951171875) 93.75%, rgb(6.667% 5.49% 11.765% / 0.32) 100% );
+  background: linear-gradient(90deg, rgba(var(--tint), 0) 0%, rgba(var(--tint), 0.22) 25%, rgba(var(--tint), 0.3) 50%, rgba(var(--tint), 0.32) 75%, rgba(var(--tint), 0.32) 100%);
   z-index: -1;
 }
 
@@ -5297,20 +4962,8 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   max-width: 59.9em;
 }
 
-.layout-desktop
-  :has(#listChildrenCollapsible)
-  :not(:has(.parentName.focuscontainer-x .button-link.itemAction.emby-button[data-type="Series"]))
-  :not(:has(.verticalSection[data-type="MusicAlbum"]))
-  .detailPagePrimaryContent
-  :not(:has(.nextUpSection .card.overflowBackdropCard.card-hoverable.card-withuserdata[data-type="Episode"]))
-  #listChildrenCollapsible,
-.layout-tv
-  :has(#listChildrenCollapsible)
-  :not(:has(.parentName.focuscontainer-x .button-link.itemAction.emby-button[data-type="Series"]))
-  :not(:has(.verticalSection[data-type="MusicAlbum"]))
-  .detailPagePrimaryContent
-  :not(:has(.nextUpSection .card.overflowBackdropCard[data-type="Episode"]))
-  #listChildrenCollapsible {
+.layout-desktop #itemDetailPage:not(:has(.parentName [data-type="Series"], .verticalSection[data-type="MusicAlbum"], .nextUpSection [data-type="Episode"])) #listChildrenCollapsible,
+.layout-tv #itemDetailPage:not(:has(.parentName [data-type="Series"], .verticalSection[data-type="MusicAlbum"], .nextUpSection [data-type="Episode"])) #listChildrenCollapsible {
   top: 0em;
   max-width: 45vh;
   height: fit-content !important;
@@ -5318,9 +4971,10 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   max-height: 29.346em;
 }
 
-.layout-desktop body:has(#itemBirthday:not(.hide)) #listChildrenCollapsible,
-.layout-tv body:has(#itemBirthday:not(.hide)) #listChildrenCollapsible {
+.layout-desktop #itemDetailPage:has(#itemBirthday:not(.hide)) #listChildrenCollapsible,
+.layout-tv #itemDetailPage:has(#itemBirthday:not(.hide)) #listChildrenCollapsible {
   max-width: 90vh !important;
+  top: 15.925em !important;
 }
 
 .layout-desktop .detailPagePrimaryContent:not(:has(.nextUpSection .card.overflowBackdropCard.card-hoverable.card-withuserdata[data-type="Episode"])) #childrenContent .itemsContainer.padded-right.vertical-wrap, 
@@ -5330,19 +4984,14 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   height: min-content;
 }
 
-.layout-desktop body:has(#itemBirthday:not(.hide)) #childrenContent .itemsContainer.padded-right.vertical-wrap, 
-.layout-tv body:has(#itemBirthday:not(.hide)) #childrenContent .itemsContainer.padded-right.vertical-wrap {
+.layout-desktop #itemDetailPage:has(#itemBirthday:not(.hide)) #childrenContent .itemsContainer.padded-right.vertical-wrap,
+.layout-tv #itemDetailPage:has(#itemBirthday:not(.hide)) #childrenContent .itemsContainer.padded-right.vertical-wrap {
   max-height: fit-content !important;
 }
 
 .layout-desktop .detailPagePrimaryContent:not(:has(.nextUpSection .card.overflowBackdropCard.card-hoverable.card-withuserdata[data-type="Episode"])) #childrenContent .itemsContainer.padded-right.vertical-wrap .card.overflowPortraitCard.card-hoverable.card-withuserdata, 
 .layout-tv .detailPagePrimaryContent:not(:has(.nextUpSection .card.overflowBackdropCard.card-hoverable.card-withuserdata[data-type="Episode"])) #childrenContent .itemsContainer.padded-right.vertical-wrap .card.overflowPortraitCard.show-focus {
   width: 8.2em;
-}
-
-.layout-desktop body:has(#itemBirthday:not(.hide)) #listChildrenCollapsible,
-.layout-tv body:has(#itemBirthday:not(.hide)) #listChildrenCollapsible {
-  top: 15.925em !important;
 }
 
 /* ---- Jellyfin Enhanced TMDB ---- */
@@ -5366,11 +5015,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   box-shadow: none !important;
   backdrop-filter: none !important;
   white-space: wrap !important;
-}
-
-.layout-desktop .streaming-lookup-container div[style*="flex-wrap: wrap"] {
-    max-height: 12vh;
-    overflow-y: scroll;
 }
 
 .layout-desktop .streaming-lookup-container div[style*="flex-wrap: wrap"] {
@@ -5495,7 +5139,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
     display: block;
     -webkit-animation: backdrop-fadein .8s ease-in normal both;
     animation: backdrop-fadein .8s ease-in normal both;
-    background-attachment: fixed;
     background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -5536,7 +5179,6 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
     display: block;
     -webkit-animation: backdrop-fadein .8s ease-in normal both;
     animation: backdrop-fadein .8s ease-in normal both;
-    background-attachment: fixed;
     background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -6251,220 +5893,10 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 }
 
 @media (max-width: 999px) and (max-height: 999px) {
-  .layout-mobile a[href*="imdb.com"]::before {
-    content: "";
-    display: inline-block;
+  .layout-mobile .itemExternalLinks a[href]::before {
     width: 2rem;
     height: 2rem;
-    background-image: url('https://i.ibb.co/WWKKmLcC/imdb.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-    
   }
-
-  .layout-mobile a[href*="trakt.tv"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/G6p74rm/trakt.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="themoviedb.org"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/Mk9r3tqm/tmdb.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="themoviedb.org/collection"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/9kvKdzj9/tmdbcollection.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="thetvdb.com"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/0jKrJ38d/tvdb.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="tvmaze.com"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/YTqbgfJc/tvmaze.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="anidb.net"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/GNzTYhz/anidb.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="anilist.co"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/tM2cNLZm/anilist.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="kitsu.app"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/Ng8RmDFg/kitsu.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="theaudiodb.com"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/TMqCZLtp/theaudiodb.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="music.apple.com"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/wZq3Xw5K/applemusic.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="musicbrainz.org"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/r2mW8XbQ/musicbrainz.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="myanimelist.net"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/YFbTWhnQ/myanimelist.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="kinopoisk.ru"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/N6TZ0yjZ/kinopoisk.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-
-  .layout-mobile a[href*="shokoanime.com"]::before {
-    content: "";
-    display: inline-block;
-    width: 2rem;
-    height: 2rem;
-    background-image: url('https://i.ibb.co/mChjxCk6/shokoanime.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    vertical-align: middle;
-  }
-}
-
-
-/* ==========================================================================
-   Jellyfin 12.2 — modern UI adapter
-   --------------------------------------------------------------------------
-   Jellyfin 12.2 boots a new React/MUI shell by default (the "modern"
-   layout). Content pages (home, library, item details, playback OSD) still
-   render with the classic DOM, so every rule above keeps working there and
-   in the legacy/TV layouts. This section re-skins the new shell (MUI app
-   bar, navigation drawer, menus, forms, controls) with the theme's own
-   variables and bridges finimalism colours into the official --jf-palette-*
-   custom-property hooks that the 12.2 web client exposes for themes.
-   ========================================================================== */
-
-
-/* ---- 12.2 palette bridge: finimalism variables -> MUI palette ---- */
-:root {
-  /* space-separated twins of --accent/--tint/--tint2 (the modern UI composes
-     alpha as rgb(R G B / a), which needs spaces instead of commas) */
-  --accentSpace: 133 100 255;
-  --tintSpace: 17 14 30;
-  --tint2Space: 71 51 145;
-
-  --jf-palette-primary-main: rgb(var(--accent));
-  --jf-palette-primary-light: rgb(var(--accent));
-  --jf-palette-primary-dark: color-mix(in srgb, rgb(var(--accent)) 82%, #000);
-  --jf-palette-primary-contrastText: #fff;
-  --jf-palette-primary-mainChannel: var(--accentSpace);
-  --jf-palette-secondary-main: rgb(var(--accent));
-  --jf-palette-secondary-contrastText: #fff;
-  --jf-palette-secondary-mainChannel: var(--accentSpace);
-  --jf-palette-background-default: rgb(var(--tint));
-  --jf-palette-background-defaultChannel: var(--tintSpace);
-  --jf-palette-background-paper: rgb(var(--tint));
-  --jf-palette-background-paperChannel: var(--tintSpace);
-  --jf-palette-AppBar-defaultBg: rgb(var(--tint));
-  --jf-palette-AppBar-transparentBg: rgba(var(--tint), 0.4);
-  --jf-palette-text-primary: #fff;
-  --jf-palette-text-secondary: rgba(255, 255, 255, 0.7);
-  --jf-palette-common-white: #fff;
-  --jf-palette-divider: rgba(255, 255, 255, 0.12);
-  --jf-palette-Button-inheritContainedBg: rgba(var(--tint2), 0.5);
-  --jf-palette-Button-inheritContainedHoverBg: rgba(var(--tint2), 0.8);
-  --jf-palette-SnackbarContent-bg: rgb(var(--tint));
-  --jf-palette-SnackbarContent-color: #fff;
-  --jf-palette-FilledInput-bg: rgba(255, 255, 255, 0.09);
-  --jf-palette-FilledInput-borderColor: rgba(255, 255, 255, 0.12);
-  --jf-palette-action-selectedOpacity: 0.2;
 }
 
 
@@ -6529,15 +5961,8 @@ body,
 
 /* ---- modern navigation drawer (small screens / narrow windows) ---- */
 .MuiDrawer-root .MuiDrawer-paper {
-  background-color: rgba(var(--tint), 0.4);
+  background-color: rgb(var(--tint));
   border-right: 0;
-}
-@supports (backdrop-filter: blur(15px)) {
-  .MuiDrawer-root .MuiDrawer-paper {
-    -webkit-backdrop-filter: blur(15px);
-    backdrop-filter: blur(15px);
-    background-color: rgb(var(--tint));
-  }
 }
 
 .MuiDrawer-root .MuiListItemButton-root {
@@ -6583,15 +6008,6 @@ body,
 .MuiAlert-root,
 .MuiSnackbarContent-root {
   border-radius: var(--rounding);
-}
-@supports (backdrop-filter: blur(15px)) {
-  .MuiMenu-paper,
-  .MuiPopover-paper,
-  .MuiDialog-paper {
-    -webkit-backdrop-filter: blur(15px);
-    backdrop-filter: blur(15px);
-    background-color: rgb(var(--tint));
-  }
 }
 
 .MuiBackdrop-root {
@@ -6683,52 +6099,182 @@ body,
 * {
   scrollbar-color: rgba(var(--tint2), 0.9) transparent;
 }
-
-
-/* ---- modern-shell selector twins ------------------------------------
-   The rules below mirror `:has()` conditions that were anchored on
-   `.mainAnimatedPages`. In the 12.2 modern layout, pages are mounted
-   inside the sibling `.skinBody` container instead, so each condition
-   gets a `.skinBody` twin (harmless duplicate in the classic layout).
-   ---------------------------------------------------------------------- */
-
-
-.layout-desktop .skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible,
-.layout-tv .skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible {
-  left: 33.2em;
-  color: #fff;
-  max-width: 54vh !important;
-  color: #fff;
-  transition: max-width 0.2s ease-out 1s, background-color 1s ease-out 2s, border-color 0.5s ease-out 2s, padding-left 1s ease-out 1s, padding-right 1s ease-out 1s !important;
-  border-radius: var(--rounding) !important;
-  height: 12.45em !important;
-}
-
-
-.layout-desktop .skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:hover,
-.layout-tv .skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) #scenesCollapsible:focus {
-  max-width: calc(100vw - 44em) !important;
-  background: rgb(var(--tint));
-  border: 0.5px solid;
-  border-color: #fff3;
-  margin-top: -1px;
-  margin-left: -1px;
-  transition: max-width 0.2s ease-out 1s, background-color 1s ease-out 0s, border-color 0.5s ease-out 0s, padding-left 1s ease-out 0.25s, padding-right 1s ease-out 0.25s, height 1s ease-out 0.25s !important;
-  border-radius: var(--rounding);
-}
-
-
-.skinBody:has(.nextUpSection) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before,
-.skinBody:has(.nextUpSection) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before {
-  animation: fadeBackdrop 1s ease-out 2s forwards !important;
-  opacity: 0.6;
-}
-
-
-.skinBody:has(.listItem.listItem-largeImage.listItem-withContentWrapper[data-type="Episode"]) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before,
-.skinBody:has(.listItem.itemAction.listItem-button.listItem-focusscale.listItem-largeImage[data-type="Episode"]) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before,
-.skinBody:has(.button-link.itemAction.emby-button[data-type="Season"]) .page.libraryPage.itemDetailPage.noSecondaryNavPage.selfBackdropPage.mainAnimatedPage::before {
-  animation: none !important;
-  opacity: 1;
-}
 /* ==== end of Jellyfin 12.2 modern UI adapter ==== */
+
+/* ---- TV Detail Page: Track Selections, Metadata & Episode Fix ---- */
+
+/* 1. Anchor track selections cleanly above Directors/Studios on both Desktop and TV */
+.layout-desktop #itemDetailPage .trackSelections,
+.layout-tv #itemDetailPage .trackSelections {
+  position: fixed !important;
+  top: auto !important;
+  bottom: 9.5em !important;
+  left: 2em !important;
+  width: 24em !important;
+  max-width: 24em !important;
+  box-sizing: border-box !important;
+}
+
+.layout-desktop #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) .trackSelections,
+.layout-tv #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) .trackSelections {
+  top: auto !important;
+  bottom: 9.5em !important;
+  left: 2em !important;
+  width: 28.5em !important;
+  max-width: 28.5em !important;
+}
+
+/* 2. Align track icons & chevrons cleanly on both Desktop (Web) and TV */
+.layout-desktop #itemDetailPage .trackSelections .selectContainer,
+.layout-tv #itemDetailPage .trackSelections .selectContainer {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  margin-left: 0 !important;
+  margin-bottom: 0.15em !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.layout-desktop #itemDetailPage .trackSelections .selectLabel,
+.layout-tv #itemDetailPage .trackSelections .selectLabel {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 1.8rem !important;
+  margin: 0 !important;
+}
+
+.layout-desktop #itemDetailPage .trackSelections .selectLabel::before,
+.layout-tv #itemDetailPage .trackSelections .selectLabel::before {
+  font-size: 1.35rem !important;
+  line-height: 1 !important;
+}
+
+.layout-desktop #itemDetailPage .trackSelections .detailTrackSelect,
+.layout-tv #itemDetailPage .trackSelections .detailTrackSelect {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  padding-right: 2.4rem !important;
+  box-sizing: border-box !important;
+  transform: none !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.layout-desktop #itemDetailPage .trackSelections .selectArrowContainer,
+.layout-tv #itemDetailPage .trackSelections .selectArrowContainer {
+  position: absolute !important;
+  right: 0.6rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
+  align-items: center !important;
+  pointer-events: none !important;
+}
+
+.layout-desktop #itemDetailPage .trackSelections .selectArrow,
+.layout-tv #itemDetailPage .trackSelections .selectArrow {
+  margin-top: 0 !important;
+}
+
+/* 3. Keep Directors/Studios cleanly below track selections with visible aligned icons */
+.layout-tv #itemDetailPage .itemDetailsGroup {
+  position: fixed !important;
+  top: auto !important;
+  bottom: 1.2em !important;
+  left: 2em !important;
+  width: 24em !important;
+  max-width: 24em !important;
+  margin-top: 0 !important;
+  padding-left: 0 !important;
+}
+
+.layout-tv #itemDetailPage .itemDetailsGroup .detailsGroupItem {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  margin-bottom: 0.25em !important;
+}
+
+.layout-tv #itemDetailPage .itemDetailsGroup .label {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 1.8rem !important;
+}
+
+.layout-tv #itemDetailPage .itemDetailsGroup .label::before {
+  font-size: 1.35rem !important;
+  line-height: 1 !important;
+}
+
+.layout-tv #itemDetailPage .itemDetailsGroup .detailsGroupItem .content,
+.layout-tv #itemDetailPage .itemDetailsGroup .detailsGroupItem .focuscontainer-x {
+  margin-left: 0 !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+
+/* 4. Fix TV Episode title & More From Season alignment */
+.layout-tv #itemDetailPage:has(.button-link.itemAction.emby-button[data-type="Season"]) .itemName.infoText.subtitle.focuscontainer-x {
+  position: fixed !important;
+  font-size: revert !important;
+  top: 8.2em !important;
+  left: 4.3em !important;
+  width: 26.54em !important;
+  transform: none !important;
+  text-align: center !important;
+  z-index: 10 !important;
+}
+
+.layout-tv #itemDetailPage .verticalSection.detailVerticalSection.moreFromSeasonSection {
+  position: fixed !important;
+  top: 12em !important;
+  bottom: auto !important;
+  left: 33.2em !important;
+  right: 2em !important;
+  width: auto !important;
+  max-width: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  z-index: 5 !important;
+  pointer-events: all !important;
+}
+
+.layout-tv .itemsContainer {
+  align-items: flex-start !important;
+}
+
+.layout-tv .card .cardScalable {
+  flex-shrink: 0 !important;
+}
+
+.layout-tv .card .cardText-first {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+}
+
+.layout-tv #itemDetailPage:has(.card[data-type="Season"]) #listChildrenCollapsible {
+  max-width: calc(100vw - 38em) !important;
+  width: calc(100vw - 38em) !important;
+  height: 15.346em !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.layout-tv #itemDetailPage:has(.card[data-type="Season"]) #childrenContent .itemsContainer {
+  max-width: 100% !important;
+  width: 100% !important;
+  max-height: 12.8em !important;
+  overflow-y: auto !important;
+  box-sizing: border-box !important;
+}
