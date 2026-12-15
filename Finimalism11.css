@@ -1028,12 +1028,13 @@ progress {
 
 .layout-desktop .sections.homeSectionsContainer, 
 .layout-tv .sections.homeSectionsContainer {
-  padding-left: max(env(safe-area-inset-left),0.5%);
+  padding-left: 0;
+  padding-right: 0;
 }
 
-.layout-desktop #homeTab .sectionTitleContainer-cards,
-.layout-tv #homeTab .sectionTitleContainer-cards {
-  padding-left: 0;
+.layout-desktop .sections.homeSectionsContainer .verticalSection,
+.layout-tv .sections.homeSectionsContainer .verticalSection {
+  padding-left: max(env(safe-area-inset-left), calc(50% - 48vw - 1.25rem - 0.2em));
 }
 
 [dir="ltr"] .padded-left {
@@ -2535,16 +2536,13 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   flex-direction: column;
   align-items: flex-start;
   position: fixed;
-  left: 2.9em;
-  transform: translateX(-50%) translateY(-100%);
+  left: auto;
+  right: calc(100% - 4.3em);
+  transform: translateX(-50%) translateY(-50%);
   top: 25.25em;
   z-index: 2;
-  padding: 1em;
-  padding-top: 1em;
-  padding-bottom: 1em;
+  padding: 0.5em 1em 3em 1em;
   min-height: 17.55em;
-  padding-bottom: 3em;
-  padding-top: 0.5em;
   opacity: 0;
   animation: fadeTitle 0.5s ease-out 1.25s forwards;
 }
@@ -3367,7 +3365,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 
 .layout-desktop #itemDetailPage .verticalSection.detailVerticalSection.moreFromArtistSection,
 .layout-tv #itemDetailPage .verticalSection.detailVerticalSection.moreFromArtistSection {
-  bottom: 1em !important;
+  bottom: 2.5em !important;
   left: 28em;
   z-index: 9;
   height: 12.5em;
@@ -4905,6 +4903,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   background: transparent;
   border-radius: var(--rounding);
 }
+
 .layout-desktop #similarCollapsible.verticalSection.detailVerticalSection.verticalSection-extrabottompadding.emby-scroller-container,
 .layout-tv #similarCollapsible.verticalSection.detailVerticalSection.verticalSection-extrabottompadding {
   position: fixed;
@@ -4937,6 +4936,14 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
   height: 100vh;
   background: linear-gradient(90deg, rgb(6.667% 5.49% 11.765% / 0) 0%, rgb(6.667% 5.49% 11.765% / 0.0728076171875) 6.25%, rgb(6.667% 5.49% 11.765% / 0.132421875) 12.5%, rgb(6.667% 5.49% 11.765% / 0.1805419921875) 18.75%, rgb(6.667% 5.49% 11.765% / 0.21875) 25%, rgb(6.667% 5.49% 11.765% / 0.2485107421875) 31.25%, rgb(6.667% 5.49% 11.765% / 0.271171875) 37.5%, rgb(6.667% 5.49% 11.765% / 0.2879638671875) 43.75%, rgb(6.667% 5.49% 11.765% / 0.3) 50%, rgb(6.667% 5.49% 11.765% / 0.3082763671875) 56.25%, rgb(6.667% 5.49% 11.765% / 0.313671875) 62.5%, rgb(6.667% 5.49% 11.765% / 0.3169482421875) 68.75%, rgb(6.667% 5.49% 11.765% / 0.31875000000000003) 75%, rgb(6.667% 5.49% 11.765% / 0.31960449218750003) 81.25%, rgb(6.667% 5.49% 11.765% / 0.319921875) 87.5%, rgb(6.667% 5.49% 11.765% / 0.3199951171875) 93.75%, rgb(6.667% 5.49% 11.765% / 0.32) 100% );
   z-index: -1;
+}
+
+.layout-desktop #itemDetailPage #additionalPartsCollapsible.verticalSection.detailVerticalSection,
+.layout-tv #itemDetailPage #additionalPartsCollapsible.verticalSection.detailVerticalSection,
+.layout-desktop #itemDetailPage #musicVideosCollapsible.verticalSection.detailVerticalSection,
+.layout-tv #itemDetailPage #musicVideosCollapsible.verticalSection.detailVerticalSection {
+  left: 28em;
+  max-width: calc(100vw - 38em);
 }
 
 .layout-desktop #similarCollapsible .card.overflowPortraitCard,
@@ -5086,7 +5093,7 @@ button[is="paper-icon-button-light"].cardOverlayButton.cardOverlayButton-hover.i
 @media (min-width: 100em) {
   .libraryPage:not(.noSecondaryNavPage) {
     padding-top: 4.6em !important;
-    width: 99%;
+    width: 100%;
   }
 }
 
@@ -6724,6 +6731,4 @@ body,
   animation: none !important;
   opacity: 1;
 }
-
-
 /* ==== end of Jellyfin 12.2 modern UI adapter ==== */
